@@ -1,0 +1,30 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+input, button, select, textarea {
+  margin: 5px;
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+button {
+  cursor: pointer;
+}
+.table {
+  border-collapse: collapse;
+  width: 60%;
+  margin: 10px auto;
+}
+.table td, .table th {
+  border: 1px solid #aaa;
+  padding: 8px;
+}
+.table th {
+  background-color: #f2f2f2;
+}
+.highlight {
+  color: red;
+  font-weight: bold;
+}
